@@ -24,7 +24,7 @@ SkillShield is shaped by the people who use it. Every release credits its contri
 
 <a href="https://github.com/skillshield-hq/skillshield/graphs/contributors"><img src="https://contrib.rocks/image?repo=skillshield-hq/skillshield" alt="Avatars of the people who have contributed to SkillShield"></a>
 
-Your avatar could be next: [pick a good first issue](https://github.com/skillshield-hq/skillshield/contribute). [CONTRIBUTORS.md](CONTRIBUTORS.md) lists everyone and what they shipped.
+Your avatar could be next: [pick a good first issue](https://github.com/skillshield-hq/skillshield/contribute). [CONTRIBUTORS.md](CONTRIBUTORS.md) lists everyone and what they shipped.use it wisely 
 
 Four ways in, from a few minutes to a weekend:
 
